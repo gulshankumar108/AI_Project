@@ -1,0 +1,10 @@
+{
+  "name": "AshaAssist",
+  "short_name": "AshaAssist",
+  "description": "Offline-first health education and community care",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ed",
+  "theme_color": "#345847",
+  "icons": []
+}
